@@ -1,0 +1,22 @@
+ [
+    {
+        "question": "What is Python?",
+        "answer": "Python is a high-level programming language."
+    },
+    {
+        "question": "What is AI?",
+        "answer": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence."
+    },
+    {
+        "question": "What is Machine Learning?",
+        "answer": "Machine Learning is a branch of AI where systems learn from data."
+    },
+    {
+        "question": "What is NLP?",
+        "answer": "Natural Language Processing helps computers understand human language."
+    },
+    {
+        "question": "Who developed Python?",
+        "answer": "Python was developed by Guido van Rossum."
+    }
+]
